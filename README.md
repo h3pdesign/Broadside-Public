@@ -14,7 +14,7 @@ Run `python3 -m http.server 8080` in this folder, then open http://localhost:808
 
 ## App Store release
 
-Broadside is live on the App Store as "Broadside Newspaper" (app id 6839681018). Since December 4, 2026 both pages carry the `apple-itunes-app` smart banner meta tag and the primary buttons link to https://apps.apple.com/app/id6839681018. The public TestFlight beta is https://testflight.apple.com/join/rrdjZYj8.
+Broadside is live on the App Store as "Broadside Newspaper" (app id 6839681018). Since December 4, 2026 both pages carry the `apple-itunes-app` smart banner meta tag and the primary buttons link to https://apps.apple.com/app/broadside-newspaper/id6839681018. The public TestFlight beta is https://testflight.apple.com/join/rrdjZYj8.
 
 Pricing (€4.99 per month, €19.99 per year, €39.99 Lifetime in Germany, 7-day free trial on the subscriptions) comes from the app's StoreKit configuration and App Store metadata as of November 27, 2026. Verify against the live listing after release. Local prices may vary. English and German pages must stay in sync.
 
