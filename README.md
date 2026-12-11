@@ -1,5 +1,16 @@
 # Broadside — public website
 
+<p align="center">
+  <a href="https://youtu.be/QWbe6JGMkro" title="Watch the Broadside promo video on YouTube">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/cover-light-text.webp">
+      <img src="assets/readme/cover-dark-text.webp" alt="Broadside: your feeds as a newspaper. Watch the promo video." width="720">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><a href="https://youtu.be/QWbe6JGMkro"><strong>▶ Watch the promo video</strong></a></p>
+
 Standalone GitHub Pages marketing site for Broadside, modeled on the Morphia and Liquid Record public websites. This repository contains only public website content and selected App Store screenshots, not the app source.
 
 Live site: https://h3pdesign.github.io/Broadside-Public/ (English) and https://h3pdesign.github.io/Broadside-Public/de/ (German)
