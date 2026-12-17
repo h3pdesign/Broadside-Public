@@ -40,3 +40,4 @@ h1,h2,.card h3{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif;l
 .capability-strip .container{display:grid;gap:12px;justify-content:stretch}.capability-strip .cap-main{font-family:ui-serif,"New York",Georgia,serif;font-size:clamp(20px,2.6vw,28px);letter-spacing:-.01em;color:var(--text,#f4ecd9)}.capability-strip .cap-row{display:flex;flex-wrap:wrap;gap:8px 24px}.capability-strip .cap-row span{font-size:12px;font-weight:600}
 
 .support-lede{max-width:680px;margin-top:22px;color:var(--muted);font-size:17px}.support-card{display:flex;flex-direction:column}.support-card:hover{border-color:#efe2c466}.support-card .text-link{margin-top:auto;align-self:flex-start}.support-card p{margin-bottom:24px}.support-note{margin-top:24px}
+@media(min-width:901px){.support-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
